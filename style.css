@@ -220,3 +220,21 @@ nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration:
 @media (max-width: 34rem) {
   .gallery-videos { grid-template-columns: minmax(0, 1fr); }
 }
+
+.watch-page { max-width: 50rem; padding-block: clamp(1.5rem, 4vw, 3rem); }
+.watch-page h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-block: .75rem 1rem; }
+.watch-page video { max-height: min(65vh, 37rem); aspect-ratio: 16 / 10; object-fit: contain; background: var(--ink); border-radius: .55rem; }
+.watch-page p { margin-top: 1rem; color: var(--muted); }
+.video-card figcaption a { color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 65%) {
+    .section-heading:not(:focus-within),
+    .social:not(:focus-within),
+    .banner-layout:not(:focus-within) {
+      animation: card-entry ease-out both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 65%;
+    }
+    .video-grid > .video-card:not(:focus-within) { animation-timing-function: cubic-bezier(.2, .65, .35, 1); animation-range: entry 0% entry 65%; }
+  }
+}

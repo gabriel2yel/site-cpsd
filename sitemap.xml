@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.montadormoveiscpsd.com.br/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://www.montadormoveiscpsd.com.br/assets/galeria-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.montadormoveiscpsd.com.br/assets/galeria-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.montadormoveiscpsd.com.br/assets/galeria-4.jpg</image:loc></image:image>
@@ -26,5 +27,82 @@
   <url>
     <loc>https://www.montadormoveiscpsd.com.br/contato/</loc>
     <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/guarda-roupa-branco/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/guarda-roupa-branco.jpg</video:thumbnail_loc>
+      <video:title>Guarda-roupa branco</video:title>
+      <video:description>Veja o guarda-roupa branco montado, com portas lisas e puxadores verticais.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/guarda-roupa-branco.mp4</video:content_loc>
+      <video:duration>11</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/painel-de-tv/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/painel-de-tv.jpg</video:thumbnail_loc>
+      <video:title>Painel de TV</video:title>
+      <video:description>Veja o painel de TV com acabamento amadeirado e o rack instalado abaixo da tela.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/painel-de-tv.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/estrutura-de-madeira/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/estrutura-de-madeira.jpg</video:thumbnail_loc>
+      <video:title>Estrutura de madeira</video:title>
+      <video:description>Confira os encaixes e o acabamento desta estrutura de madeira montada pela CPSD.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/estrutura-de-madeira.mp4</video:content_loc>
+      <video:duration>11</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/beliche-com-bancada/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/beliche-com-bancada.jpg</video:thumbnail_loc>
+      <video:title>Beliche com bancada</video:title>
+      <video:description>Veja o beliche escuro montado com bancada, nichos e escada lateral.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/beliche-com-bancada.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/armario-branco/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/armario-branco.jpg</video:thumbnail_loc>
+      <video:title>Armário branco</video:title>
+      <video:description>Veja o acabamento frontal do armário branco e o alinhamento das portas.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/armario-branco.mp4</video:content_loc>
+      <video:duration>11</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/gabinete-de-cozinha/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/gabinete-de-cozinha.jpg</video:thumbnail_loc>
+      <video:title>Gabinete de cozinha</video:title>
+      <video:description>Veja o gabinete azul montado sob a bancada escura da cozinha.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/gabinete-de-cozinha.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.montadormoveiscpsd.com.br/galeria/guarda-roupa-de-correr/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://www.montadormoveiscpsd.com.br/videos/guarda-roupa-de-correr.jpg</video:thumbnail_loc>
+      <video:title>Guarda-roupa com portas de correr</video:title>
+      <video:description>Confira as portas de correr e o acabamento do guarda-roupa branco.</video:description>
+      <video:content_loc>https://www.montadormoveiscpsd.com.br/videos/guarda-roupa-de-correr.mp4</video:content_loc>
+      <video:duration>39</video:duration>
+    </video:video>
   </url>
 </urlset>
